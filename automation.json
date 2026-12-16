@@ -1,0 +1,125 @@
+[
+    {
+        "name": "Auto Messenger",
+        "task_num": 5,
+        "click": [
+            [
+                899,
+                1052
+            ]
+        ],
+        "increment click": [
+            [
+                480,
+                417
+            ],
+            [
+                487,
+                499
+            ],
+            "y"
+        ],
+        "iteration": 10
+    },
+    {
+        "name": "Messenger",
+        "task_num": 5,
+        "click": [
+            [
+                896,
+                1043
+            ]
+        ],
+        "increment click": [
+            [
+                274,
+                336
+            ],
+            [
+                265,
+                424
+            ],
+            "y"
+        ],
+        "click1": [
+            [
+                865,
+                962
+            ]
+        ],
+        "type": [
+            "hi"
+        ],
+        "enter1": "Enter",
+        "iteration": 4,
+        "time": 1.5
+    },
+    {
+        "name": "increment click",
+        "task_num": 5,
+        "click": [
+            [
+                1774,
+                13
+            ]
+        ],
+        "increment click": [
+            [
+                1442,
+                201
+            ],
+            [
+                1413,
+                334
+            ],
+            "y",
+            "y"
+        ],
+        "iteration": 5,
+        "time": 1.5
+    },
+    {
+        "name": "testing",
+        "task_num": 5,
+        "click": [
+            [
+                565,
+                1043
+            ]
+        ],
+        "type": [
+            "paint"
+        ],
+        "enter1": "Enter",
+        "iteration": 5,
+        "time": 2.0
+    },
+    {
+        "name": "click",
+        "task_num": 5,
+        "click": [
+            [
+                1441,
+                28
+            ]
+        ],
+        "click1": [
+            [
+                1774,
+                15
+            ]
+        ],
+        "increment click": [
+            [
+                967,
+                7
+            ],
+            [
+                925,
+                190
+            ],
+            "y"
+        ],
+        "iteration": 10
+    }
+]
